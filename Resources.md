@@ -5,6 +5,7 @@ Arc's is being build using Tauri, on a Rust backend and with a Javascript front 
 
 ### Tauri
 [Guides](https://tauri.app/v1/guides/) - Tauri is fairly well documented and has some very nice guides
+
 [Guide to make a GitHub app in Tauri](https://www.twilio.com/blog/build-a-cross-platform-desktop-application-with-rust-using-tauri) - This guide shows many of the elements of Tauri in a 'real-world' example, with many code examples.
 
 ### Front-end (undecided Javascript framework)
